@@ -20,7 +20,7 @@ This project focuses on building an end-to-end pipeline:
 
 - Architecture: (e.g., MobileNetV4 / other CNN-based model)  
 - Task: Image classification (mushroom types / categories)  
-- Framework: PyTorch / TensorFlow (adjust based on your implementation)  
+- Framework: PyTorch / TensorFlow  
 
 > _Details about training configuration, hyperparameters, and performance metrics will be added as the project progresses._
 
